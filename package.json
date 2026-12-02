@@ -1,13 +1,20 @@
+
 {
   "name": "microsoft-integration",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Microsoft Integration using AWS Lambda and Node.js",
+  "type": "module",
+  "main": "index.mjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "nodejs",
+    "aws",
+    "lambda",
+    "microsoft-graph"
+  ],
+  "author": "Aditya",
   "license": "ISC",
-  "type": "module"
+  "dependencies": {}
 }
