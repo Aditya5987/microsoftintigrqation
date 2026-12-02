@@ -1,0 +1,14 @@
+
+
+{
+  "action": "disable_user",
+  "userId": "12345",
+  "provider": "microsoft",
+  "tenantId": "your-tenant-id",
+  "requestedBy": "admin@example.com",
+  "timestamp": "2026-12-02T10:30:00Z",
+  "metadata": {
+    "source": "local-testing",
+    "environment": "development"
+  }
+}
